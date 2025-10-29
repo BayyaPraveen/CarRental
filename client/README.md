@@ -1,0 +1,1 @@
+To Run `npm run dev` To open `cd client` for client side application run

@@ -1,0 +1,1 @@
+To run server side `cd server` then `npm run server` 
